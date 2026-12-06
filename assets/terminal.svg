@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="331" viewBox="0 0 660 331" role="img" aria-label="Terminal: whoami — Sai Ramesh Pérez, Senior Full Stack Engineer">
+<style>text{font-family:"JetBrains Mono","Cascadia Code",Consolas,"SF Mono",Menlo,"DejaVu Sans Mono",monospace;font-size:15px;white-space:pre}</style>
+<defs><linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#22c55e"/></linearGradient></defs>
+<rect x="1" y="1" width="658" height="329" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect x="1" y="1" width="658" height="38" rx="12" fill="#161b22"/><rect x="1" y="27" width="658" height="12" fill="#161b22"/>
+<rect x="1" y="38" width="658" height="2" fill="url(#bar)"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/><circle cx="44" cy="20" r="6" fill="#febc2e"/><circle cx="64" cy="20" r="6" fill="#28c840"/>
+<text x="330.0" y="25" text-anchor="middle" fill="#8b949e" style="font-size:13px">ramesh@santo-domingo: ~</text>
+<clipPath id="c0"><rect x="26" y="61" height="24" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;36;96;96;0" keyTimes="0.0000;0.0250;0.0429;0.0857;0.9571;1.0000"/></rect></clipPath>
+<text x="28" y="78" clip-path="url(#c0)" fill="#e6edf3"><tspan fill="#22c55e">➜</tspan> <tspan fill="#818cf8">~</tspan> whoami</text>
+<text x="28" y="105" opacity="0"><tspan fill="#e6edf3" font-weight="700">Sai Ramesh Pérez</tspan><tspan fill="#8b949e"> · Senior Full Stack Engineer</tspan><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.1071;0.9571"/></text>
+<clipPath id="c2"><rect x="26" y="115" height="24" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;36;160;160;0" keyTimes="0.0000;0.1393;0.1571;0.2214;0.9571;1.0000"/></rect></clipPath>
+<text x="28" y="132" clip-path="url(#c2)" fill="#e6edf3"><tspan fill="#22c55e">➜</tspan> <tspan fill="#818cf8">~</tspan> cat stack.txt</text>
+<text x="28" y="159" opacity="0"><tspan fill="#79c0ff">.NET 8 · C# · Vue 3 · React · Angular · NestJS · TypeScript</tspan><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.2429;0.9571"/></text>
+<clipPath id="c4"><rect x="26" y="169" height="24" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;36;151;151;0" keyTimes="0.0000;0.2750;0.2929;0.3500;0.9571;1.0000"/></rect></clipPath>
+<text x="28" y="186" clip-path="url(#c4)" fill="#e6edf3"><tspan fill="#22c55e">➜</tspan> <tspan fill="#818cf8">~</tspan> ls ./domains</text>
+<text x="28" y="213" opacity="0"><tspan fill="#d2a8ff">payments/  pos-terminals/  cooperative-banking/  fintech/</tspan><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.3714;0.9571"/></text>
+<clipPath id="c6"><rect x="26" y="223" height="24" width="0"><animate attributeName="width" dur="14.0s" repeatCount="indefinite" values="0;0;36;96;96;0" keyTimes="0.0000;0.4036;0.4214;0.4571;0.9571;1.0000"/></rect></clipPath>
+<text x="28" y="240" clip-path="url(#c6)" fill="#e6edf3"><tspan fill="#22c55e">➜</tspan> <tspan fill="#818cf8">~</tspan> uptime</text>
+<text x="28" y="267" opacity="0"><tspan fill="#7ee787">7+ years shipping software from the Dominican Republic</tspan><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.4786;0.9571"/></text>
+<g opacity="0"><animate attributeName="opacity" dur="14.0s" repeatCount="indefinite" calcMode="discrete" values="0;1;0" keyTimes="0.0000;0.5143;0.9571"/><text x="28" y="294" fill="#e6edf3"><tspan fill="#22c55e">➜</tspan> <tspan fill="#818cf8">~</tspan> </text><rect x="66" y="280" width="9" height="18" fill="#22c55e"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite" calcMode="discrete" keyTimes="0;0.5;1"/></rect></g>
+</svg>
