@@ -21,6 +21,18 @@ jobs:
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark&color_snake=#22c55e
 
+      - name: Remove progress bar
+        run: |
+          python3 - <<'PY'
+          import glob, re
+          for f in glob.glob("dist/*.svg"):
+              s = open(f).read()
+              s = re.sub(r'<rect class="u [^>]*/>', "", s)
+              s = s.replace('viewBox="-16 -32 880 192" width="880" height="192"',
+                            'viewBox="-16 -32 880 176" width="880" height="176"')
+              open(f, "w").write(s)
+          PY
+
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
